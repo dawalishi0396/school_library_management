@@ -1,0 +1,5 @@
+mysql-connector-python>=8.0.32
+torch>=2.0.0
+transformers>=4.35.0
+modelscope>=1.8.0
+safetensors>=0.3.0
